@@ -4,9 +4,7 @@
 
 
 
-<p align="center">
-  <em>Home server dashboard providing a centralized interface for accessing and monitoring self-hosted services.</em>
-</p>
+
 
 Documentation for my personal home server and self-hosted homelab running on Debian Linux.
 
@@ -19,7 +17,9 @@ This repository documents the server's **architecture, storage, networking, Dock
 <p align="center">
   <img src="assets/Homepage.png" alt="Home Server Dashboard" width="900">
 </p>
-
+<p align="center">
+  <em>Home server dashboard providing a centralized interface for accessing and monitoring self-hosted services.</em>
+</p>
 <p align="center">
   <img src="assets/Beszel.png" alt="Beszel Server Monitoring" width="900">
 </p>
