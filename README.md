@@ -1,24 +1,8 @@
 # 🏡 Home Server Repository
 
-![Debian](https://img.shields.io/badge/OS-Debian-A81D33?style=flat&logo=debian&logoColor=white)
-![Android](https://img.shields.io/badge/Mobile-Android-34A853?style=flat&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Kernel-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Container-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Mesh-Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+![Debian Home Server](assets/banner.png)
 
-![AdGuard Home](https://img.shields.io/badge/DNS-AdGuard%20Home-68BC71?style=flat&logo=adguard&logoColor=white)
-![Caddy](https://img.shields.io/badge/Proxy-Caddy-1F88C0?style=flat&logo=caddy&logoColor=white)
-![Vaultwarden](https://img.shields.io/badge/Password%20Manager-Vaultwarden-175DDC?style=flat&logo=bitwarden&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Cloud-Nextcloud-0082C9?style=flat&logo=nextcloud&logoColor=white)
-![Portainer](https://img.shields.io/badge/Manage-Portainer-13BEF9?style=flat&logo=portainer&logoColor=white)
-![Uptime Kuma](https://img.shields.io/badge/Monitoring-Uptime%20Kuma-5CDD8B?style=flat&logo=uptimekuma&logoColor=white)
-![ntfy](https://img.shields.io/badge/Notifications-ntfy-317F6B?style=flat&logo=ntfy&logoColor=white)
-![Beszel](https://img.shields.io/badge/Stats-Beszel-10B981?style=flat&logo=beszel&logoColor=white)
-![Stirling PDF](https://img.shields.io/badge/PDF-Stirling%20PDF-FF6B35?style=flat&logo=adobeacrobatreader&logoColor=white)
 
-<p align="center">
-  <img src="assets/Homepage.png" alt="Home Server Dashboard" width="900">
-</p>
 
 <p align="center">
   <em>Home server dashboard providing a centralized interface for accessing and monitoring self-hosted services.</em>
@@ -31,6 +15,10 @@ This repository documents the server's **architecture, storage, networking, Dock
 > **Security + simplicity + reliability, with minimal ongoing maintenance.**
 
 ---
+
+<p align="center">
+  <img src="assets/Homepage.png" alt="Home Server Dashboard" width="900">
+</p>
 
 <p align="center">
   <img src="assets/Beszel.png" alt="Beszel Server Monitoring" width="900">
